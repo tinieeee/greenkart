@@ -1,0 +1,11 @@
+{
+  "stepDefinitions": [
+    "cypress/e2e/**/*.ts",
+    "cypress/support/step_definitions/**/*.ts"
+  ],
+  "filterSpecs": true,
+  "omitFiltered": true,
+  "messages": {
+    "enabled": true
+  }
+}
